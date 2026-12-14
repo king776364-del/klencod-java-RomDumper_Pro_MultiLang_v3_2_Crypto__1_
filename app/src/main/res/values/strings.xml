@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROM Dumper Pro</string>
+    <string name="btn_language">Language 🌐</string>
+    <string name="plan_free_status">FREE EDITION • Remaining ROM Dumps: %1$d / 1</string>
+    <string name="plan_pro_active">PRO EDITION UNLOCKED • Unlimited ROM Dumps</string>
+    <string name="btn_upgrade_pro">Upgrade to PRO (25 Crypto) • Unlimited Dumps &amp; No Ads</string>
+    <string name="label_output_dir">Output Directory:</string>
+    <string name="label_threads">Parallel Threads (1 - 16):</string>
+    <string name="cb_essential_only">Essential ROM &amp; Network Only (Skip userdata &amp; sdc)</string>
+    <string name="cb_turbo_store">Turbo Store (Fast Uncompressed ZIP)</string>
+    <string name="cb_create_zip">Create ZIP Archive After Dump</string>
+    <string name="btn_start_dump">Start ROM Dump</string>
+    <string name="status_idle">Idle - Ready</string>
+    <string name="status_checking_root">Checking root access...</string>
+    <string name="status_root_failed">Root check failed</string>
+    <string name="status_parts_not_found">Partition path not found</string>
+    <string name="status_no_parts">No partitions found</string>
+    <string name="status_dumping_progress">Dumping partitions: %1$d / %2$d</string>
+    <string name="status_creating_zip">Creating ZIP archive...</string>
+    <string name="status_completed">Dump completed successfully.</string>
+    <string name="status_failed">Process failed</string>
+    <string name="log_already_running">Process is already running...</string>
+    <string name="log_starting_dump">Starting essential ROM dump...</string>
+    <string name="log_root_ok">Root access confirmed (uid=0).</string>
+    <string name="log_all_done">All tasks finished.</string>
+    <string name="err_empty_dir">Error: Output directory cannot be empty.</string>
+    <string name="err_no_root">Error: Root privileges (uid=0) not available.</string>
+    <string name="err_no_parts_dir">Error: Could not locate block partitions directory.</string>
+    <string name="err_empty_parts">Error: No valid partitions found.</string>
+    <string name="select_language">Select Language</string>
+    <string name="upgrade_dialog_title">Unlock PRO Version (25 Crypto)</string>
+    <string name="upgrade_dialog_body">Free version allows 1 ROM extraction only.\n\nUpgrade to PRO (%1$s) for:\n• Unlimited ROM Extractions\n• Ad-Free Experience\n\nSend 25 crypto to wallet address:\n%3$s\n\nThen enter your activation code for Device ID: %2$s</string>
+    <string name="enter_activation_code_hint">Enter Activation Code</string>
+    <string name="btn_pay_paypal">Copy Crypto Wallet (25 Crypto)</string>
+    <string name="btn_activate_code">Activate Code</string>
+    <string name="msg_pro_activated">PRO Version Activated Successfully!</string>
+    <string name="msg_invalid_code">Invalid activation code for this device.</string>
+    <string name="ad_banner_placeholder">[AD SPACE] Upgrade to PRO (25 Crypto) to remove ads &amp; unlock unlimited ROM dumps</string>
+    <string name="btn_ad_sponsor">Sponsored Offer / Remove Ads</string>
+    <string name="ad_interstitial_title">Sponsored Message</string>
+    <string name="ad_interstitial_desc">Upgrade to ROM Dumper PRO (25 Crypto to 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231) for unlimited extractions without ads.</string>
+</resources>

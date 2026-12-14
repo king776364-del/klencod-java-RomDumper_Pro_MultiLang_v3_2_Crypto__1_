@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROM 提取专家 Pro</string>
+    <string name="btn_language">语言 🌐</string>
+    <string name="plan_free_status">免费版 • 剩余提取次数: %1$d / 1</string>
+    <string name="plan_pro_active">专业版已激活 • 无限次提取 ROM</string>
+    <string name="btn_upgrade_pro">升级专业版 (25 加密资产) • 无限提取 &amp; 无广告</string>
+    <string name="label_output_dir">保存目录:</string>
+    <string name="label_threads">并行线程数 (1 - 16):</string>
+    <string name="cb_essential_only">仅提取核心 ROM 与基带分区 (跳过 userdata 和 sdc)</string>
+    <string name="cb_turbo_store">极速打包 (无压缩 ZIP)</string>
+    <string name="cb_create_zip">提取完成后生成 ZIP 压缩包</string>
+    <string name="btn_start_dump">开始提取 ROM</string>
+    <string name="status_idle">准备就绪</string>
+    <string name="status_checking_root">正在检查 Root 权限...</string>
+    <string name="status_root_failed">Root 权限获取失败</string>
+    <string name="status_parts_not_found">未找到分区目录</string>
+    <string name="status_no_parts">未检测到可用分区</string>
+    <string name="status_dumping_progress">正在提取分区: %1$d / %2$d</string>
+    <string name="status_creating_zip">正在创建 ZIP 压缩包...</string>
+    <string name="status_completed">ROM 提取成功完成。</string>
+    <string name="status_failed">提取失败</string>
+    <string name="log_already_running">任务正在运行中...</string>
+    <string name="log_starting_dump">开始提取核心 ROM 分区...</string>
+    <string name="log_root_ok">已确认 Root 权限 (uid=0)。</string>
+    <string name="log_all_done">所有任务已完成。</string>
+    <string name="err_empty_dir">错误：保存目录不能为空。</string>
+    <string name="err_no_root">错误：未获得 Root 权限 (uid=0)。</string>
+    <string name="err_no_parts_dir">错误：无法定位块设备分区目录。</string>
+    <string name="err_empty_parts">错误：没有可提取的有效分区。</string>
+    <string name="select_language">选择语言</string>
+    <string name="upgrade_dialog_title">解锁专业版 (25 加密资产)</string>
+    <string name="upgrade_dialog_body">免费版仅允许提取 1 次 ROM。\n\n升级至专业版 (%1$s) 即可享受：\n• 无限次 ROM 提取\n• 完全去除广告\n\n发送 25 加密资产至钱包地址：\n%3$s\n\n然后输入设备 ID 对应的激活码: %2$s</string>
+    <string name="enter_activation_code_hint">输入激活码</string>
+    <string name="btn_pay_paypal">复制钱包地址 (25 加密资产)</string>
+    <string name="btn_activate_code">激活授权码</string>
+    <string name="msg_pro_activated">专业版激活成功！</string>
+    <string name="msg_invalid_code">此设备的激活码无效。</string>
+    <string name="ad_banner_placeholder">[广告位] 升级专业版 (25 加密资产) 去除广告并解锁无限提取</string>
+    <string name="btn_ad_sponsor">赞助广告 / 去除广告</string>
+    <string name="ad_interstitial_title">赞助信息</string>
+    <string name="ad_interstitial_desc">升级至 ROM Dumper PRO（发送 25 加密资产至 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231），享受无限次提取与无广告体验。</string>
+</resources>

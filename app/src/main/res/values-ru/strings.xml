@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROM Dumper Pro</string>
+    <string name="btn_language">Язык 🌐</string>
+    <string name="plan_free_status">БЕСПЛАТНАЯ ВЕРСИЯ • Осталось дампов: %1$d / 1</string>
+    <string name="plan_pro_active">PRO ВЕРСИЯ АКТИВНА • Безлимитные дампы ROM</string>
+    <string name="btn_upgrade_pro">Купить PRO (25 Crypto) • Безлимит и без рекламы</string>
+    <string name="label_output_dir">Папка сохранения:</string>
+    <string name="label_threads">Потоки (1 - 16):</string>
+    <string name="cb_essential_only">Только основные разделы ROM и сети (без userdata и sdc)</string>
+    <string name="cb_turbo_store">Turbo Store (Быстрый ZIP без сжатия)</string>
+    <string name="cb_create_zip">Создать ZIP-архив после дампа</string>
+    <string name="btn_start_dump">Начать дамп ROM</string>
+    <string name="status_idle">Готов к работе</string>
+    <string name="status_checking_root">Проверка Root-прав...</string>
+    <string name="status_root_failed">Ошибка Root-доступа</string>
+    <string name="status_parts_not_found">Путь разделов не найден</string>
+    <string name="status_no_parts">Разделы не найдены</string>
+    <string name="status_dumping_progress">Извлечение разделов: %1$d / %2$d</string>
+    <string name="status_creating_zip">Создание ZIP-архива...</string>
+    <string name="status_completed">Дамп успешно завершен.</string>
+    <string name="status_failed">Ошибка выполнения</string>
+    <string name="log_already_running">Процесс уже запущен...</string>
+    <string name="log_starting_dump">Запуск извлечения основных разделов...</string>
+    <string name="log_root_ok">Root-доступ подтвержден (uid=0).</string>
+    <string name="log_all_done">Все задачи выполнены.</string>
+    <string name="err_empty_dir">Ошибка: Укажите папку сохранения.</string>
+    <string name="err_no_root">Ошибка: Нет прав Root (uid=0).</string>
+    <string name="err_no_parts_dir">Ошибка: Каталог разделов не найден.</string>
+    <string name="err_empty_parts">Ошибка: Нет доступных разделов.</string>
+    <string name="select_language">Выберите язык</string>
+    <string name="upgrade_dialog_title">Разблокировать PRO (25 Crypto)</string>
+    <string name="upgrade_dialog_body">Бесплатная версия позволяет сделать только 1 дамп.\n\nПерейдите на PRO (%1$s):\n• Безлимитное извлечение ROM\n• Без рекламы\n\nОтправьте 25 crypto на адрес:\n%3$s\n\nи введите код для ID: %2$s</string>
+    <string name="enter_activation_code_hint">Введите код активации</string>
+    <string name="btn_pay_paypal">Копировать адрес Crypto (25 Crypto)</string>
+    <string name="btn_activate_code">Активировать</string>
+    <string name="msg_pro_activated">PRO версия успешно активирована!</string>
+    <string name="msg_invalid_code">Неверный код активации для этого устройства.</string>
+    <string name="ad_banner_placeholder">[РЕКЛАМА] Перейдите на PRO (25 Crypto), чтобы убрать рекламу и снять лимит</string>
+    <string name="btn_ad_sponsor">Реклама / Убрать рекламу</string>
+    <string name="ad_interstitial_title">Рекламное сообщение</string>
+    <string name="ad_interstitial_desc">Перейдите на ROM Dumper PRO (25 Crypto на 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231) для безлимитной работы без рекламы.</string>
+</resources>

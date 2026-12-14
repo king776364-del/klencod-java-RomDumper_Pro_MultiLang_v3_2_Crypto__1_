@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROM Dumper Pro</string>
+    <string name="btn_language">Dil 🌐</string>
+    <string name="plan_free_status">ÜCRETSİZ SÜRÜM • Kalan ROM Çıkarma: %1$d / 1</string>
+    <string name="plan_pro_active">PRO SÜRÜM AKTİF • Sınırsız ROM Çıkarma</string>
+    <string name="btn_upgrade_pro">PRO\'ya Yükselt (25 Crypto) • Sınırsız &amp; Reklamsız</string>
+    <string name="label_output_dir">Kayıt Klasörü:</string>
+    <string name="label_threads">Paralel İş Parçacığı (1 - 16):</string>
+    <string name="cb_essential_only">Yalnızca Temel ROM ve Ağ (userdata ve sdc atlanır)</string>
+    <string name="cb_turbo_store">Turbo Store (Hızlı Sıkıştırmasız ZIP)</string>
+    <string name="cb_create_zip">Çıkarma Sonrası ZIP Arşivi Oluştur</string>
+    <string name="btn_start_dump">ROM Çıkarmayı Başlat</string>
+    <string name="status_idle">Hazır</string>
+    <string name="status_checking_root">Root erişimi kontrol ediliyor...</string>
+    <string name="status_root_failed">Root kontrolü başarısız</string>
+    <string name="status_parts_not_found">Bölüm yolu bulunamadı</string>
+    <string name="status_no_parts">Bölüm bulunamadı</string>
+    <string name="status_dumping_progress">Bölümler çıkarılıyor: %1$d / %2$d</string>
+    <string name="status_creating_zip">ZIP arşivi oluşturuluyor...</string>
+    <string name="status_completed">ROM çıkarma başarıyla tamamlandı.</string>
+    <string name="status_failed">İşlem başarısız</string>
+    <string name="log_already_running">İşlem zaten çalışıyor...</string>
+    <string name="log_starting_dump">Temel ROM çıkarma başlatılıyor...</string>
+    <string name="log_root_ok">Root erişimi doğrulandı (uid=0).</string>
+    <string name="log_all_done">Tüm görevler tamamlandı.</string>
+    <string name="err_empty_dir">Hata: Kayıt klasörü boş olamaz.</string>
+    <string name="err_no_root">Hata: Root yetkisi (uid=0) yok.</string>
+    <string name="err_no_parts_dir">Hata: Blok bölümleri dizini bulunamadı.</string>
+    <string name="err_empty_parts">Hata: Geçerli bölüm bulunamadı.</string>
+    <string name="select_language">Dil Seçin</string>
+    <string name="upgrade_dialog_title">PRO Sürümün Kilidini Aç (25 Crypto)</string>
+    <string name="upgrade_dialog_body">Ücretsiz sürüm yalnızca 1 ROM çıkarmaya izin verir.\n\nPRO (%1$s) avantajları:\n• Sınırsız ROM Çıkarma\n• Reklamsız Deneyim\n\n25 crypto gönderin:\n%3$s\n\nArdından Cihaz Kimliği için kodu girin: %2$s</string>
+    <string name="enter_activation_code_hint">Aktivasyon Kodunu Girin</string>
+    <string name="btn_pay_paypal">Crypto Adresini Kopyala (25 Crypto)</string>
+    <string name="btn_activate_code">Kodu Etkinleştir</string>
+    <string name="msg_pro_activated">PRO Sürüm Başarıyla Etkinleştirildi!</string>
+    <string name="msg_invalid_code">Bu cihaz için geçersiz aktivasyon kodu.</string>
+    <string name="ad_banner_placeholder">[REKLAM ALANI] Reklamları kaldırmak ve sınırsız çıkarma için PRO\'ya (25 Crypto) geçin</string>
+    <string name="btn_ad_sponsor">Sponsorlu / Reklamları Kaldır</string>
+    <string name="ad_interstitial_title">Sponsorlu Mesaj</string>
+    <string name="ad_interstitial_desc">Sınırsız ve reklamsız kullanım için ROM Dumper PRO\'ya (25 Crypto -> 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231) yükseltin.</string>
+</resources>

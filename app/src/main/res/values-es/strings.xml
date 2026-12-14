@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ROM Dumper Pro</string>
+    <string name="btn_language">Idioma 🌐</string>
+    <string name="plan_free_status">EDICIÓN GRATIS • Extracciones restantes: %1$d / 1</string>
+    <string name="plan_pro_active">EDICIÓN PRO ACTIVA • Extracciones ilimitadas</string>
+    <string name="btn_upgrade_pro">Actualizar a PRO (25 Crypto) • Ilimitado y Sin Anuncios</string>
+    <string name="label_output_dir">Directorio de salida:</string>
+    <string name="label_threads">Hilos paralelos (1 - 16):</string>
+    <string name="cb_essential_only">Solo ROM esencial y red (Omitir userdata y sdc)</string>
+    <string name="cb_turbo_store">Turbo Store (ZIP rápido sin compresión)</string>
+    <string name="cb_create_zip">Crear archivo ZIP después de extraer</string>
+    <string name="btn_start_dump">Iniciar extracción de ROM</string>
+    <string name="status_idle">Listo</string>
+    <string name="status_checking_root">Verificando acceso root...</string>
+    <string name="status_root_failed">Error de acceso root</string>
+    <string name="status_parts_not_found">Ruta de particiones no encontrada</string>
+    <string name="status_no_parts">No se encontraron particiones</string>
+    <string name="status_dumping_progress">Extrayendo particiones: %1$d / %2$d</string>
+    <string name="status_creating_zip">Creando archivo ZIP...</string>
+    <string name="status_completed">Extracción completada con éxito.</string>
+    <string name="status_failed">Proceso fallido</string>
+    <string name="log_already_running">El proceso ya está en ejecución...</string>
+    <string name="log_starting_dump">Iniciando extracción esencial de ROM...</string>
+    <string name="log_root_ok">Acceso root confirmado (uid=0).</string>
+    <string name="log_all_done">Todas las tareas finalizadas.</string>
+    <string name="err_empty_dir">Error: El directorio no puede estar vacío.</string>
+    <string name="err_no_root">Error: Privilegios root no disponibles.</string>
+    <string name="err_no_parts_dir">Error: No se encontró el directorio de particiones.</string>
+    <string name="err_empty_parts">Error: No hay particiones válidas.</string>
+    <string name="select_language">Seleccionar idioma</string>
+    <string name="upgrade_dialog_title">Desbloquear Versión PRO (25 Crypto)</string>
+    <string name="upgrade_dialog_body">La versión gratuita permite 1 extracción de ROM.\n\nActualiza a PRO (%1$s) para:\n• Extracciones ilimitadas\n• Sin anuncios\n\nEnvía 25 crypto a la dirección:\n%3$s\n\ne ingresa el código para ID: %2$s</string>
+    <string name="enter_activation_code_hint">Código de activación</string>
+    <string name="btn_pay_paypal">Copiar dirección Crypto (25 Crypto)</string>
+    <string name="btn_activate_code">Activar código</string>
+    <string name="msg_pro_activated">¡Versión PRO activada con éxito!</string>
+    <string name="msg_invalid_code">Código inválido para este dispositivo.</string>
+    <string name="ad_banner_placeholder">[ANUNCIO] Actualiza a PRO (25 Crypto) para quitar anuncios y extraer ROMs ilimitadas</string>
+    <string name="btn_ad_sponsor">Patrocinado / Quitar Anuncios</string>
+    <string name="ad_interstitial_title">Mensaje Patrocinado</string>
+    <string name="ad_interstitial_desc">Actualiza a ROM Dumper PRO (25 Crypto a 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231) para extracciones ilimitadas sin anuncios.</string>
+</resources>

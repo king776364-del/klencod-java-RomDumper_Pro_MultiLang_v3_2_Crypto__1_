@@ -1,0 +1,2 @@
+-keep class com.alhatami.romdumper.** { *; }
+-dontwarn com.alhatami.romdumper.**

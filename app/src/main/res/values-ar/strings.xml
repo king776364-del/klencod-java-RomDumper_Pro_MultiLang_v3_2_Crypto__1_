@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">مستخرج الروم الاحترافي</string>
+    <string name="btn_language">اللغة 🌐</string>
+    <string name="plan_free_status">النسخة المجانية • محاولات استخراج الروم المتبقية: %1$d / 1</string>
+    <string name="plan_pro_active">النسخة المدفوعة مفعّلة • استخراج روم لا نهائي</string>
+    <string name="btn_upgrade_pro">الترقية للنسخة المدفوعة (25 عملة رقمية) • استخراج لا نهائي وبدون إعلانات</string>
+    <string name="label_output_dir">مجلد الحفظ:</string>
+    <string name="label_threads">عدد المسارات المتوازية (1 - 16):</string>
+    <string name="cb_essential_only">ملفات الروم والشبكة الأساسية فقط (تخطي userdata و sdc)</string>
+    <string name="cb_turbo_store">تغليف سريع (Turbo Store ZIP)</string>
+    <string name="cb_create_zip">ضغط الملفات في أرشيف ZIP بعد الاستخراج</string>
+    <string name="btn_start_dump">بدء استخراج الروم</string>
+    <string name="status_idle">جاهز للعمل</string>
+    <string name="status_checking_root">جاري التحقق من صلاحيات الروت...</string>
+    <string name="status_root_failed">فشل التحقق من الروت</string>
+    <string name="status_parts_not_found">لم يتم العثور على مسار الأقسام</string>
+    <string name="status_no_parts">لا توجد أقسام متاحة</string>
+    <string name="status_dumping_progress">جاري استخراج الأقسام: %1$d / %2$d</string>
+    <string name="status_creating_zip">جاري إنشاء ملف ZIP...</string>
+    <string name="status_completed">تم استخراج الروم بنجاح.</string>
+    <string name="status_failed">فشلت العملية</string>
+    <string name="log_already_running">العملية قيد التشغيل بالفعل...</string>
+    <string name="log_starting_dump">بدء استخراج ملفات الروم الأساسية...</string>
+    <string name="log_root_ok">تم تأكيد صلاحيات الروت (uid=0).</string>
+    <string name="log_all_done">اكتملت جميع المهام بنجاح.</string>
+    <string name="err_empty_dir">خطأ: مسار الحفظ لا يمكن أن يكون فارغاً.</string>
+    <string name="err_no_root">خطأ: صلاحيات الروت (uid=0) غير متوفرة.</string>
+    <string name="err_no_parts_dir">خطأ: تعذر الوصول إلى مجلد أقسام الذاكرة.</string>
+    <string name="err_empty_parts">خطأ: لم يتم العثور على أقسام صالحة.</string>
+    <string name="select_language">اختر اللغة</string>
+    <string name="upgrade_dialog_title">فتح النسخة المدفوعة (25 عملة رقمية)</string>
+    <string name="upgrade_dialog_body">النسخة المجانية تمنحك استخراج الروم مرة واحدة فقط.\n\nقم بالترقية إلى النسخة المدفوعة (%1$s) للحصول على:\n• استخراج روم إلى ما لا نهاية\n• إزالة جميع الإعلانات نهائياً\n• حماية وربط دائم بجهازك\n\nأرسل 25 عملة رقمية إلى عنوان المحفظة:\n%3$s\n\nثم أدخل كود التفعيل الخاص بمعرّف جهازك: %2$s</string>
+    <string name="enter_activation_code_hint">أدخل كود التفعيل هنا</string>
+    <string name="btn_pay_paypal">نسخ عنوان المحفظة (25 عملة رقمية)</string>
+    <string name="btn_activate_code">تفعيل الكود</string>
+    <string name="msg_pro_activated">تم تفعيل النسخة المدفوعة بنجاح!</string>
+    <string name="msg_invalid_code">كود التفعيل غير صحيح لهذا الجهاز.</string>
+    <string name="ad_banner_placeholder">[مساحة إعلانية] قم بالترقية للنسخة المدفوعة (25 عملة رقمية) لإزالة الإعلانات واستخراج الروم بلا حدود</string>
+    <string name="btn_ad_sponsor">إعلان ممول / إزالة الإعلانات</string>
+    <string name="ad_interstitial_title">إعلان ممول</string>
+    <string name="ad_interstitial_desc">قم بالترقية للنسخة المدفوعة (25 عملة رقمية إلى 0x5FfD1e0DE3AE9cf98F57C9dc04972058f7349231) للحصول على استخراج لا نهائي بدون إعلانات.</string>
+</resources>
